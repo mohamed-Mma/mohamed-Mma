@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 74" width="190" height="74"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" dur="2.6s" begin="0.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+<animateTransform attributeName="transform" type="rotate" values="-2.5 95.0 37.0;2.5 95.0 37.0;-2.5 95.0 37.0" keyTimes="0;0.5;1" dur="3.2s" begin="0.9s" repeatCount="indefinite" additive="sum" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<rect x="14" y="14" width="168" height="52" fill="#FFF4D6" stroke="#111111" stroke-width="4"/>
+<rect x="8" y="8" width="168" height="52" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+<path transform="translate(34 22) scale(1.17)" d="m12 1.608 12 20.784H0Z" fill="#111111" stroke="#111111" stroke-width="0.9" stroke-linejoin="round"/>
+<text x="74" y="41" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="18" fill="#111111">VERCEL</text></g></svg>

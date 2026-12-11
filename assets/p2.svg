@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 270" width="620" height="270">
+<defs><pattern id="d2" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#111111" fill-opacity="0.10"/></pattern>
+<clipPath id="k2"><rect x="6" y="6" width="596" height="240"/></clipPath></defs>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" dur="3.4s" begin="0.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+<rect x="18" y="18" width="596" height="240" fill="#FFF4D6" stroke="#111111" stroke-width="5"/>
+<rect x="6" y="6" width="596" height="240" fill="#FF8FB1" stroke="#111111" stroke-width="5"/>
+<rect x="6" y="6" width="596" height="240" fill="url(#d2)"/>
+<rect x="30" y="28" width="58" height="40" fill="#111111"/>
+<text x="59" y="57" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="24" fill="#FFFFFF">02</text>
+<rect x="504" y="33" width="79" height="30" fill="#111111"/><rect x="501" y="30" width="79" height="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="540.5" y="49.68" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="13" fill="#111111" letter-spacing="0.5">VERCEL</text><rect x="434" y="33" width="60" height="30" fill="#111111"/><rect x="431" y="30" width="60" height="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="461.0" y="49.68" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="13" fill="#111111" letter-spacing="0.5">SOLO</text>
+<text x="32" y="112" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="25" fill="#111111">Masjid El Sheikh El Tayeb</text>
+<text x="32" y="143" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="19" fill="#111111">A website for Sheikh El Tayeb Mosque.</text>
+<rect x="32" y="160" width="403" height="32" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="233.5" y="182" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" fill="#111111">Designed and developed independently (solo)</text>
+<text x="32" y="222" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="15" fill="#111111">masjid-el-sheikh-el-tayeb.vercel.app</text>
+<rect x="398" y="198" width="178" height="36" fill="#111111"/>
+<text x="416" y="222" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="16" fill="#FFFFFF">VISIT SITE</text>
+<text x="546" y="222" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="16" fill="#FFFFFF"><animateTransform attributeName="transform" type="translate" values="0 0;10 0;0 0" dur="0.9s" repeatCount="indefinite"/>→</text>
+<g clip-path="url(#k2)"><rect x="-120" y="0" width="46" height="270" fill="#FFFFFF" fill-opacity="0.35" transform="skewX(-20)"><animate attributeName="x" values="-120;760;760" keyTimes="0;0.3;1" dur="5.5s" begin="0.6s" repeatCount="indefinite"/></rect></g>
+</g></svg>

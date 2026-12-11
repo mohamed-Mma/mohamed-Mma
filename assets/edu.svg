@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 270" width="1280" height="270">
+<defs><pattern id="ed" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#111111" fill-opacity="0.12"/></pattern></defs>
+<rect x="34" y="36" width="1212" height="214" fill="#FFF4D6" stroke="#111111" stroke-width="5"/>
+<rect x="20" y="22" width="1212" height="214" fill="#5EEAA8" stroke="#111111" stroke-width="5"/>
+<rect x="20" y="22" width="1212" height="214" fill="url(#ed)"/>
+<g transform="translate(66 62)"><animateTransform attributeName="transform" type="translate" values="66 62;66 54;66 62" dur="3.2s" repeatCount="indefinite"/>
+<rect x="-6" y="-6" width="156" height="150" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+<g transform="translate(6 18) scale(1.0)">
+<path d="M66 6 L132 34 L66 62 L0 34 Z" fill="#111111"/>
+<path d="M26 54 L26 86 Q66 112 106 86 L106 54 L66 72 Z" fill="#111111"/>
+<path d="M126 38 L126 90" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+<circle cx="126" cy="96" r="7" fill="#FFD93D" stroke="#111111" stroke-width="3"/></g></g>
+<rect x="262" y="48" width="164" height="36" fill="#111111"/><rect x="262" y="48" width="164" height="36" fill="#111111" stroke="#111111" stroke-width="3"/><text x="344.0" y="72.48" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="18" fill="#5EEAA8">EDUCATION</text>
+<text font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="32" fill="#111111">
+<tspan x="262" y="130">I work in the educational field,</tspan>
+<tspan x="262" y="172">building learning platforms</tspan>
+<tspan x="262" y="214">and educational websites.</tspan></text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.6s" repeatCount="indefinite"/>
+<g transform="rotate(4 1060 90)"><rect x="935" y="67" width="250" height="46" fill="#111111"/><rect x="930" y="62" width="250" height="46" fill="#FFD93D" stroke="#111111" stroke-width="3"/><text x="1055.0" y="91.12" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="17" fill="#111111">LEARNING PLATFORMS</text></g>
+<g transform="rotate(-3 1050 160)"><rect x="907" y="137" width="300" height="46" fill="#111111"/><rect x="902" y="132" width="300" height="46" fill="#FF8FB1" stroke="#111111" stroke-width="3"/><text x="1052.0" y="161.12" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="17" fill="#111111">EDUCATIONAL WEBSITES</text></g></g>
+</svg>

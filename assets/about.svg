@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 230" width="1280" height="230">
+<defs><pattern id="ad" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#111111" fill-opacity="0.12"/></pattern></defs>
+<rect x="34" y="36" width="1212" height="170" fill="#111111"/>
+<rect x="20" y="22" width="1212" height="170" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+<rect x="20" y="22" width="1212" height="170" fill="url(#ad)"/>
+<rect x="20" y="22" width="22" height="170" fill="#C0FF72" stroke="#111111" stroke-width="5"/>
+<text font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="31" fill="#111111">
+<tspan x="78" y="82">An Egyptian student who loves building digital projects,</tspan>
+<tspan x="78" y="124">taking hardware apart, and trying new technology</tspan>
+<tspan x="78" y="166">to see how it works.</tspan></text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+<g transform="rotate(5 1110 56)"><rect x="1022" y="36" width="190" height="48" fill="#111111"/><rect x="1016" y="30" width="190" height="48" fill="#FFD93D" stroke="#111111" stroke-width="3"/><text x="1111.0" y="60.48" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="18" fill="#111111" letter-spacing="0.5">STILL LEARNING</text></g></g>
+</svg>

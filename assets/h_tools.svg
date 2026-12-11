@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 94" width="152" height="94"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" dur="2.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+<rect x="16" y="16" width="120" height="62" fill="#FFF4D6" stroke="#111111" stroke-width="4"/>
+<rect x="8" y="8" width="120" height="62" fill="#7CC8FF" stroke="#111111" stroke-width="4"/>
+<text x="68.0" y="48" text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,'Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="26" fill="#111111">TOOLS</text></g></svg>
